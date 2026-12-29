@@ -1,7 +1,7 @@
 /* Dy&Lau — page d'accueil
-   Palette Di Hellaw Consulting, en version plus vive : Marron Ébène, Or rose (dérivé de l'Or Sable),
+   Palette Di Hellaw Consulting, en version plus vive : Marron Ébène, Gold Satiné #C6A15B,
    Beige Minéral, Crème Clair, Taupe et Vert Olive, avec une saturation renforcée.
-   Les variables « blue » et « gold » gardent leur nom : « blue » porte le marron, « gold » l'or rose. */
+   Les variables « blue » et « gold » gardent leur nom : « blue » porte le marron, « gold » le Gold Satiné. */
 
 :root {
   --cream: #faf7f2;   /* fond principal : blanc crème très clair */
@@ -17,15 +17,15 @@
   --blue: #422615;      /* Marron Ébène */
   --blue-soft: #f1e9e0; /* Marron Ébène, très clair */
 
-  --gold: #d98670;        /* Or rose (dérivé de l'Or Sable) : fond des boutons */
-  --gold-grad: linear-gradient(135deg, #f6c6b6 0%, #d98670 52%, #bb6450 100%); /* reflet or rose des boutons */
-  --gold-grad-hover: linear-gradient(135deg, #eeb3a0 0%, #c6705a 52%, #a95443 100%);
+  --gold: #c6a15b;        /* Gold Satiné #C6A15B : fond des boutons */
+  --gold-grad: linear-gradient(135deg, #f3dc9a 0%, #c6a15b 52%, #a07a38 100%); /* reflet satiné des boutons */
+  --gold-grad-hover: linear-gradient(135deg, #e8cc82 0%, #b48d47 52%, #8c682c 100%);
   --taupe: #a98a69;       /* Taupe */
   --olive: #66783f;       /* Vert Olive (accent optionnel) */
-  --gold-hover: #c6705a;
-  --gold-light: #f5d9cf;
-  --gold-accent: #d98670; /* textes or rose (titre du hero, chiffres, détails) */
-  --gold-text: #a8503c;   /* petits textes or rose (foncé, lisible) */
+  --gold-hover: #b48d47;
+  --gold-light: #f1e4c6;
+  --gold-accent: #c6a15b; /* textes Gold Satiné (titre du hero, chiffres, détails) */
+  --gold-text: #8f6d2c;   /* petits textes Gold Satiné (foncé, lisible) */
 
   --f-text: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
   --f-serif: "DM Serif Display", Georgia, "Times New Roman", serif;
@@ -135,7 +135,7 @@ html:not(.edition) [data-vide] { display: none !important; }
   transform: translateX(-6px);
   transition: width .45s var(--ease), margin .45s var(--ease), opacity .45s var(--ease), transform .45s var(--ease);
 }
-.btn--cta:hover { transform: translateY(-2px); background: var(--gold-grad-hover); box-shadow: 0 10px 24px -14px rgba(168, 80, 60, .5); }
+.btn--cta:hover { transform: translateY(-2px); background: var(--gold-grad-hover); box-shadow: 0 10px 24px -14px rgba(143, 109, 44, .5); }
 .btn--cta:hover::after, .btn--cta:focus-visible::after { width: 16px; margin-left: 0; opacity: 1; transform: translateX(0); }
 .btn--cta:active { transform: translateY(0) scale(.98); box-shadow: none; }
 @keyframes shine {
@@ -304,7 +304,7 @@ html:not(.edition) [data-vide] { display: none !important; }
    Sur les bénéfices, les blocs de la méthode et les cartes témoignages. main.js donne la position
    de la souris dans chaque carte (--gx, --gy) et la couleur (--glow), qui passe du jaune au bleu
    du logo de la gauche vers la droite de l'écran. */
-.card, .etape, .sig-benefit { --gx: -9999px; --gy: -9999px; --glow: #d98670; position: relative; isolation: isolate; }
+.card, .etape, .sig-benefit { --gx: -9999px; --gy: -9999px; --glow: #c6a15b; position: relative; isolation: isolate; }
 .card::before, .etape::before, .sig-benefit::before {
   /* bordure lumineuse */
   content: ""; position: absolute; inset: 0; z-index: 3; pointer-events: none;
@@ -330,8 +330,8 @@ html:not(.edition) [data-vide] { display: none !important; }
 .transfo { position: relative; isolation: isolate; z-index: 1; }
 .transfo .transfo__bg {
   background:
-    radial-gradient(40vmax 40vmax at 88% 22%, rgba(217, 134, 112, 0.34), rgba(217, 134, 112, 0) 70%),
-    radial-gradient(34vmax 34vmax at 8% 80%, rgba(217, 134, 112, 0.24), rgba(217, 134, 112, 0) 70%),
+    radial-gradient(40vmax 40vmax at 88% 22%, rgba(198, 161, 91, 0.34), rgba(198, 161, 91, 0) 70%),
+    radial-gradient(34vmax 34vmax at 8% 80%, rgba(198, 161, 91, 0.24), rgba(198, 161, 91, 0) 70%),
     radial-gradient(28vmax 28vmax at 20% 10%, rgba(66, 38, 21, 0.09), rgba(66, 38, 21, 0) 70%),
     var(--cream);
 }
@@ -388,9 +388,9 @@ html:not(.edition) [data-vide] { display: none !important; }
 .sq__pic { position: absolute; top: 0; bottom: 0; left: 50%; width: var(--sq-hero); min-width: 100%; height: 100%; max-width: none; transform: translateX(-50%); object-fit: cover; -webkit-user-drag: none; }
 .sq__panel iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; z-index: 2; }
 .sq__soon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; text-align: center; }
-.sq__soon--0 { background: radial-gradient(120% 90% at 20% 15%, #f8e6df 0%, #eebaa9 55%, #d98670 100%); }
+.sq__soon--0 { background: radial-gradient(120% 90% at 20% 15%, #f6eedb 0%, #e6cd96 55%, #c6a15b 100%); }
 .sq__soon--1 { background: radial-gradient(120% 90% at 80% 20%, #f3ece4 0%, #dac7af 55%, #a98a69 100%); }
-.sq__soon--2 { background: radial-gradient(120% 90% at 30% 80%, #faf7f2 0%, #ebdecd 60%, #e7a08c 100%); }
+.sq__soon--2 { background: radial-gradient(120% 90% at 30% 80%, #faf7f2 0%, #ebdecd 60%, #d9b977 100%); }
 .sq__soon-mark { font-family: "DM Serif Display", serif; font-style: italic; font-size: clamp(34px, 5cqi, 60px); line-height: 1; color: var(--blue); opacity: 0; transition: opacity var(--sq-ms) var(--sq-ease); }
 .sq__soon-mark b { font-weight: 400; color: #fff; }
 .sq__soon--1 .sq__soon-mark b, .sq__soon--2 .sq__soon-mark b { color: var(--gold); }
@@ -441,10 +441,10 @@ html:not(.edition) [data-vide] { display: none !important; }
 .charge {
   background: var(--white); border: 1px solid var(--gold); border-radius: var(--radius);
   padding: clamp(28px, 3vw, 44px);
-  box-shadow: 0 0 0 6px rgba(217, 134, 112, .1), 0 24px 60px -32px rgba(168, 80, 60, .45);
+  box-shadow: 0 0 0 6px rgba(198, 161, 91, .1), 0 24px 60px -32px rgba(143, 109, 44, .45);
   transition: box-shadow .4s var(--ease);
 }
-.charge:focus-within { box-shadow: 0 0 0 6px rgba(217, 134, 112, .18), 0 24px 60px -28px rgba(168, 80, 60, .55); }
+.charge:focus-within { box-shadow: 0 0 0 6px rgba(198, 161, 91, .18), 0 24px 60px -28px rgba(143, 109, 44, .55); }
 .charge__title { font-size: 18px; font-weight: 500; letter-spacing: -.005em; line-height: 1.4; color: var(--ink); }
 .charge__list { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
 
@@ -529,8 +529,8 @@ html:not(.edition) [data-vide] { display: none !important; }
 .methode__bg {
   position: sticky; top: 0; height: 100vh; height: 100lvh;
   background:
-    radial-gradient(42vmax 42vmax at 12% 28%, rgba(217, 134, 112, 0.37), rgba(217, 134, 112, 0) 70%),
-    radial-gradient(36vmax 36vmax at 90% 78%, rgba(217, 134, 112, 0.27), rgba(217, 134, 112, 0) 70%),
+    radial-gradient(42vmax 42vmax at 12% 28%, rgba(198, 161, 91, 0.37), rgba(198, 161, 91, 0) 70%),
+    radial-gradient(36vmax 36vmax at 90% 78%, rgba(198, 161, 91, 0.27), rgba(198, 161, 91, 0) 70%),
     radial-gradient(30vmax 30vmax at 78% 12%, rgba(66, 38, 21, 0.10), rgba(66, 38, 21, 0) 70%),
     var(--cream);
 }
@@ -547,7 +547,7 @@ html:not(.edition) [data-vide] { display: none !important; }
 }
 .etapes__dot {
   position: absolute; left: 50%; top: calc(var(--progress) * 100%); width: 14px; height: 14px; border-radius: 50%;
-  background: var(--gold); box-shadow: 0 0 0 5px rgba(217, 134, 112, .25);
+  background: var(--gold); box-shadow: 0 0 0 5px rgba(198, 161, 91, .25);
   transform: translate(-50%, -50%);
 }
 .etapes__list { display: grid; gap: 24px; }
@@ -576,9 +576,9 @@ html:not(.edition) [data-vide] { display: none !important; }
 .js .etapes.is-live .etape { opacity: .45; }
 .js .etapes.is-live .etape.is-active {
   opacity: 1; transform: scale(1.025); border-color: var(--gold);
-  box-shadow: 0 0 0 6px rgba(217, 134, 112, .14), 0 24px 60px -28px rgba(168, 80, 60, .55);
+  box-shadow: 0 0 0 6px rgba(198, 161, 91, .14), 0 24px 60px -28px rgba(143, 109, 44, .55);
 }
-.etape.is-active .etape__icon { background: rgba(217, 134, 112, .18); color: var(--gold); }
+.etape.is-active .etape__icon { background: rgba(198, 161, 91, .18); color: var(--gold); }
 .etape.is-active .etape__num, .etape.is-active .etape__label { color: var(--gold); }
 
 .methode__foot { margin-top: 80px; text-align: center; display: grid; justify-items: center; }
@@ -628,7 +628,7 @@ html:not(.edition) [data-vide] { display: none !important; }
 
 /* Dans cette section, les accents sont inversés : le bleu du logo remplace le jaune, et inversement.
    --sig-card / --sig-media / --sig-line : les fonds et lignes jaune pâle deviennent bleu pâle. */
-.signature { --sig-card: #f4f6ec; --sig-media: #e2e8d2; --sig-line: #d2dbbb; --sig-gold-text: #96473a; }
+.signature { --sig-card: #f4f6ec; --sig-media: #e2e8d2; --sig-line: #d2dbbb; --sig-gold-text: #7d5e24; }
 
 /* Deux blocs vidéo de même taille */
 .sig-videos { margin-top: 64px; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(20px, 2.4vw, 32px); align-items: stretch; }
@@ -816,7 +816,7 @@ textarea.field { resize: vertical; min-height: 96px; }
 /* ---------- Pied de page ----------
    Compact : trois colonnes (présentation 45 %, deux colonnes de liens), barre du bas. */
 /* Fond : jaune du logo très léger ; bande du copyright en blanc crème */
-.footer { background: #f9ede8; color: var(--ink); border-top: 1px solid #f0d0c4; padding: 48px 0 0; }
+.footer { background: #f8f1e2; color: var(--ink); border-top: 1px solid #ecdcb6; padding: 48px 0 0; }
 .footer__grid { display: grid; grid-template-columns: 45% 1fr 1fr; gap: 40px; align-items: start; }
 .footer__logo { display: inline-block; }
 .footer__logo img { height: 34px; width: auto; }

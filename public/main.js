@@ -624,7 +624,7 @@ let glowTick = false;
 function paintGlow() {
   glowTick = false;
   const p = Math.round(Math.min(1, Math.max(0, glowX / window.innerWidth)) * 100);
-  const color = `color-mix(in oklab, #422615 ${p}%, #d98670)`;
+  const color = `color-mix(in oklab, #422615 ${p}%, #c6a15b)`;
   $$(GLOW_SEL).forEach((el) => {
     const r = el.getBoundingClientRect();
     if (r.bottom < -300 || r.top > window.innerHeight + 300) return;
