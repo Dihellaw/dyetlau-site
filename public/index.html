@@ -1,0 +1,560 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dy&amp;Lau · Ton bras droit marketing et organisationnel</title>
+  <meta name="description" content="Dy&amp;Lau accompagne les entrepreneurs francophones en marketing et en organisation, directement dans leur business. Pour vendre plus, sans tout porter seul.">
+  <link rel="icon" type="image/png" href="Assets/Images/web/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@1&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#contenu">Aller au contenu</a>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <div class="nav__inner wrap">
+      <a class="nav__logo" href="#top" aria-label="Dy&amp;Lau, retour en haut de page">
+        <picture>
+          <source srcset="Assets/Images/web/logo-sm.webp" type="image/webp">
+          <img src="Assets/Images/web/logo-sm.png" alt="Di Hellaw Consulting" width="1349" height="272">
+        </picture>
+      </a>
+      <nav class="nav__links" id="nav-links" aria-label="Navigation principale">
+        <a data-k="nav-1" href="#transformations">Transformations</a>
+        <a data-k="nav-2" href="#methode">Méthode</a>
+        <a data-k="nav-3" href="#journee-signature">Journée signature</a>
+        <a data-k="nav-4" href="#questions">FAQ</a>
+        <a data-k="nav-5" class="btn btn--gold btn--cta nav__cta-mobile" href="#candidature">Diagnostic gratuit</a>
+      </nav>
+      <a data-k="nav-6" class="btn btn--gold btn--cta nav__cta" href="#candidature">Diagnostic gratuit</a>
+      <button class="nav__burger" id="burger" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Ouvrir le menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenu">
+
+    <!-- Hero animé et section du dessous : épinglés ensemble pendant l'animation (main.js) -->
+    <div class="xhero-wrap" id="xhero-wrap">
+      <!-- Hero : la vidéo encadrée s'agrandit au défilement (main.js, GSAP) -->
+      <section class="xhero" id="top" aria-labelledby="hero-title">
+        <div class="xhero__stage" id="xhero-stage">
+          <div class="xhero__overlay" id="xhero-overlay">
+            <h1 class="xhero__words" id="hero-title">
+              <span data-k="hero-w1" class="xhero__w xhero__w--top">élève</span>
+              <span data-k="hero-w2" class="xhero__w xhero__w--right">ton</span>
+              <span data-k="hero-w3" class="xhero__w xhero__w--bottom">entreprise</span>
+            </h1>
+          </div>
+          <div class="xhero__video" id="xhero-video" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 760px)" srcset="Assets/Images/web/hero-2c17-poster-mobile.webp" type="image/webp">
+              <source media="(max-width: 760px)" srcset="Assets/Images/web/hero-2c17-poster-mobile.jpg">
+              <source srcset="Assets/Images/web/hero-2c17-poster.webp" type="image/webp">
+              <img class="hero__poster" src="Assets/Images/web/hero-2c17-poster.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+            </picture>
+            <!-- main.js choisit la version (ordinateur ou téléphone) et ne lance rien si « réduire les animations » est activé -->
+            <video class="hero__video" muted loop playsinline preload="none"
+                   data-src="Assets/Videos/hero-2c17.mp4" data-src-mobile="Assets/Videos/hero-2c17-mobile.mp4"></video>
+          </div>
+        </div>
+      </section>
+
+      <!-- Copie du hero, juste sous le hero -->
+      <section class="hero-copie" id="hero-copie" aria-labelledby="hero-title-copie">
+        <div class="hero hero--copie">
+          <div class="hero__media" aria-hidden="true">
+            <picture>
+              <source media="(max-width: 760px)" srcset="Assets/Images/web/hero-poster-mobile.webp" type="image/webp">
+              <source media="(max-width: 760px)" srcset="Assets/Images/web/hero-poster-mobile.jpg">
+              <source srcset="Assets/Images/web/hero-poster.webp" type="image/webp">
+              <img class="hero__poster" src="Assets/Images/web/hero-poster.jpg" alt="" width="1920" height="1080" loading="lazy">
+            </picture>
+            <!-- main.js choisit la version (ordinateur ou téléphone) et ne lance rien si « réduire les animations » est activé -->
+            <video class="hero__video" muted loop playsinline preload="none"
+                   data-src="Assets/Videos/hero.mp4" data-src-mobile="Assets/Videos/hero-mobile.mp4"></video>
+          </div>
+          <div class="hero__scrim" aria-hidden="true"></div>
+          <div class="hero__content wrap">
+            <h2 class="hero__title" id="hero-title-copie">
+              <span data-k="copie-top-1" class="hero__line">Ton bras droit <em>marketing &amp; organisationnel</em> en francophonie.</span>
+            </h2>
+            <p data-k="copie-top-2" class="hero__sub">Pour vendre plus, sans tout porter seul.</p>
+            <p data-k="copie-top-3" class="hero__team">Dylan te fait vendre plus. Laura structure ton business pour qu'il tienne.</p>
+            <div class="hero__actions">
+              <a data-k="copie-top-4" class="btn btn--gold btn--cta btn--lg" href="#candidature">Diagnostic gratuit</a>
+              <a class="hero__secondary" href="#masterclass">
+                <span class="hero__play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5v11l8.5-5.5z"/></svg></span>
+                <span class="hero__secondary-text">
+                  <span data-k="copie-top-5" class="hero__secondary-main">Pas encore prêt ? Regarde la Masterclass Business.</span>
+                  <span data-k="copie-top-6" class="hero__secondary-meta">7 semaines · gratuit · sur YouTube</span>
+                </span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Transformations -->
+    <section class="transfo" id="transformations" aria-labelledby="transfo-title">
+      <!-- Calque d'arrière-plan collant : il reste en place pendant le défilement -->
+      <div class="bg-sticky" aria-hidden="true"><div class="methode__bg transfo__bg"></div></div>
+      <div class="transfo__inner">
+        <header class="wrap section-head">
+          <p data-k="transformations-e1" class="eyebrow reveal">Transformations</p>
+          <h2 data-k="transformations-1" class="h2 reveal" id="transfo-title">Ils l'ont vécu. Ils te le racontent.</h2>
+          <p data-k="transformations-2" class="section-head__lead reveal">Des entrepreneurs, en boutique ou en ligne. Leur business avant, leur business après, avec leurs mots.</p>
+        </header>
+        <div class="wrap sq-wrap">
+          <div class="sq" id="carousel">
+            <div class="sq__controls">
+              <button class="sq__arrow" type="button" data-rail="prev" aria-label="Témoignage précédent">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+              </button>
+              <button class="sq__arrow" type="button" data-rail="next" aria-label="Témoignage suivant">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+              </button>
+            </div>
+            <div class="sq__viewport" id="rail">
+              <div class="sq__strip" id="sq-strip" role="tablist" aria-label="Témoignages clients">
+                <!-- Panneaux générés par main.js depuis textes.json -->
+              </div>
+            </div>
+            <div class="sq__caps" id="transfo-list" role="tabpanel" aria-live="polite">
+              <!-- Légendes générées par main.js depuis textes.json -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Tu fais tout -->
+        <section class="wrap probleme" id="probleme" aria-labelledby="probleme-title">
+          <div class="probleme__grid">
+            <div class="probleme__text">
+              <h2 data-k="probleme-1" class="probleme__title reveal" id="probleme-title">Tu fais <em>tout</em>.</h2>
+              <p data-k="probleme-2" class="statement reveal">Les ventes, les clients, l'admin, les problèmes. Ton business tourne, mais il tourne grâce à toi, et tu n'en peux plus.</p>
+            </div>
+            <form class="charge reveal" id="charge" aria-labelledby="charge-title">
+              <h3 data-k="probleme-3" class="charge__title" id="charge-title">Qu'est-ce que tu portes seul aujourd'hui&nbsp;?</h3>
+              <div class="charge__list" role="group" aria-labelledby="charge-title">
+              <label class="chip chip--dy"><input type="checkbox" value="dy" checked><span data-k="probleme-4">Trouver des clients</span></label>
+              <label class="chip chip--dy"><input type="checkbox" value="dy" checked><span data-k="probleme-5">Vendre et conclure</span></label>
+              <label class="chip chip--dy"><input type="checkbox" value="dy"><span data-k="probleme-6">Ton offre et tes prix</span></label>
+              <label class="chip chip--dy"><input type="checkbox" value="dy"><span data-k="probleme-7">Ta communication</span></label>
+              <label class="chip chip--lau"><input type="checkbox" value="lau" checked><span data-k="probleme-8">Les factures et les encaissements</span></label>
+              <label class="chip chip--lau"><input type="checkbox" value="lau"><span data-k="probleme-9">Recruter et gérer l'équipe</span></label>
+              <label class="chip chip--lau"><input type="checkbox" value="lau"><span data-k="probleme-10">Les tâches qui reviennent</span></label>
+              <label class="chip chip--lau"><input type="checkbox" value="lau" checked><span data-k="probleme-11">Retrouver un document, un accès</span></label>
+              </div>
+              <div class="charge__result">
+                <div class="charge__out" id="charge-out" aria-live="polite"></div>
+                <a data-k="probleme-12" class="btn btn--gold btn--cta btn--lg charge__cta" id="charge-cta" href="#candidature">Diagnostic gratuit</a>
+              </div>
+            </form>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <!-- Équipe -->
+    <section class="section equipe" id="equipe" aria-labelledby="equipe-title">
+      <div class="wrap">
+        <h2 data-k="equipe-1" class="h2 reveal" id="equipe-title">Deux bras droits. Un seul business&nbsp;: le tien.</h2>
+        <p data-k="equipe-2" class="lead reveal">On travaille avec toi, dans ton business, dans l'opérationnel. Pas de rapport à lire seul dans ton coin.</p>
+        <figure class="equipe__photo reveal">
+          <picture>
+            <source srcset="Assets/Images/web/dylan-laura-urbain.webp" type="image/webp">
+            <img src="Assets/Images/web/dylan-laura-urbain.jpg" alt="Dylan et Laura, fondateurs de Dy&amp;Lau" width="470" height="470" loading="lazy">
+          </picture>
+        </figure>
+        <div class="equipe__grid">
+          <article class="person person--dy reveal">
+            <div class="person__body">
+              <h3 data-k="equipe-3" class="person__name">Dylan</h3>
+              <p data-k="equipe-4" class="person__role">Le marketing</p>
+              <p data-k="equipe-5" class="person__result">Plus de ventes.</p>
+              <ul class="ticks">
+                <li data-k="equipe-6">Ton positionnement unique, celui qu'on ne confond avec personne.</li>
+                <li data-k="equipe-7">Une offre qui se vend, avec une promesse claire et un prix juste.</li>
+                <li data-k="equipe-8">Un tunnel de vente qui tourne, même quand tu n'es pas là.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="person person--lau reveal">
+            <div class="person__body">
+              <h3 data-k="equipe-9" class="person__name">Laura</h3>
+              <p data-k="equipe-10" class="person__role">L'organisation</p>
+              <p data-k="equipe-11" class="person__result">Un business qui tient sans que tu sois partout.</p>
+              <ul class="ticks">
+                <li data-k="equipe-12"><strong>Tes chiffres en ordre&nbsp;:</strong> pré-comptabilité, factures, encaissements et dépenses, en lien avec ton expert-comptable.</li>
+                <li data-k="equipe-13"><strong>Ton équipe&nbsp;:</strong> organisation RH, fiches de poste, recrutement, intégration.</li>
+                <li data-k="equipe-14"><strong>Ton management&nbsp;:</strong> routines d'équipe, réunions utiles, suivi des objectifs.</li>
+                <li data-k="equipe-15"><strong>Tes process&nbsp;:</strong> les tâches qui reviennent, écrites étape par étape, prêtes à être confiées.</li>
+                <li data-k="equipe-16"><strong>Tes informations internes&nbsp;:</strong> documents, accès, contacts et procédures, rangés au même endroit.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Méthode -->
+    <section class="methode" id="methode" aria-labelledby="methode-title">
+      <!-- Calque d'arrière-plan collant : il reste en place pendant que les blocs défilent -->
+      <div class="bg-sticky" aria-hidden="true"><div class="methode__bg"></div></div>
+      <div class="wrap methode__inner">
+        <header class="methode__head">
+          <p data-k="methode-e1" class="eyebrow reveal">Méthode</p>
+          <h2 data-k="methode-e2" class="h2 reveal" id="methode-title">3 étapes qui changent ton business</h2>
+        </header>
+        <div class="etapes" id="etapes">
+          <div class="etapes__rail" aria-hidden="true"><span class="etapes__fill"></span><span class="etapes__dot"></span></div>
+          <ol class="etapes__list" aria-label="Les trois étapes de l'accompagnement">
+          <li class="etape">
+            <span class="etape__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4.5V3h6v1.5"/><circle cx="11.5" cy="12" r="2.8"/><path d="M13.6 14.1L16 16.5"/></svg></span>
+            <p class="etape__meta"><span class="etape__num" aria-hidden="true">01</span><span data-k="methode-e10" class="etape__label">Le 1er mois</span></p>
+            <h3 data-k="methode-e11" class="etape__title">Embarquement</h3>
+            <p data-k="methode-e12" class="etape__hook">Audit et élaboration de la stratégie</p>
+            <p data-k="methode-e13" class="etape__text">On analyse tout&nbsp;: tes offres, ton équipe, tes marges, ton acquisition, ton organisation, tes process.</p>
+          </li>
+          <li class="etape">
+            <span class="etape__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 6.5l5.5-2 6 2 5.5-2v13l-5.5 2-6-2-5.5 2z"/><path d="M9 4.5v13M15 6.5v13"/></svg></span>
+            <p class="etape__meta"><span class="etape__num" aria-hidden="true">02</span><span data-k="methode-e20" class="etape__label">Jusqu'à la fin du 3e mois</span></p>
+            <h3 data-k="methode-e21" class="etape__title">Exécution</h3>
+            <p data-k="methode-e22" class="etape__hook">Plan d'action et mise en place</p>
+            <p data-k="methode-e23" class="etape__text">Les priorités sont définies, on passe à l'opérationnel avec toi. Tu sais exactement où tu vas, avec un suivi régulier des avancées.</p>
+          </li>
+          <li class="etape">
+            <span class="etape__icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 13.7-5.6L20 8.5"/><path d="M20 4v4.5h-4.5"/><path d="M20 12a8 8 0 0 1-13.7 5.6L4 15.5"/><path d="M4 20v-4.5h4.5"/></svg></span>
+            <p class="etape__meta"><span class="etape__num" aria-hidden="true">03</span><span data-k="methode-e30" class="etape__label">À partir du 4e mois</span></p>
+            <h3 data-k="methode-e31" class="etape__title">Optimisation</h3>
+            <p data-k="methode-e32" class="etape__hook">On améliore et on fait grandir ce qui marche</p>
+            <p data-k="methode-e33" class="etape__text">Ce qui a été mis en place a fait ses preuves. On automatise tes process jusqu'à ce que tu ne sois plus dans l'opérationnel.</p>
+          </li>
+          </ol>
+        </div>
+        <div class="methode__foot">
+          <p data-k="methode-f1" class="methode__min reveal">3 mois minimum. Ensuite, on continue au mois si tu veux faire grandir ce qui marche.</p>
+          <p data-k="methode-f2" class="methode__next reveal">Découvre par quoi on va commencer.</p>
+          <div class="methode__cta reveal">
+            <a class="btn btn--gold btn--cta btn--lg" href="#candidature"><span data-k="methode-f3">Diagnostic gratuit</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journée signature -->
+    <section class="section signature" id="journee-signature" aria-labelledby="signature-title">
+      <!-- Calque d'arrière-plan collant, comme la méthode, en bleu du logo -->
+      <div class="bg-sticky" aria-hidden="true"><div class="methode__bg signature__bg"></div></div>
+      <div class="wrap">
+        <header class="section-head">
+          <h2 data-k="signature-1" class="h2 reveal" id="signature-title">Ta journée signature</h2>
+          <p data-k="signature-2" class="section-head__lead reveal">Une journée pour changer ton business. Que tu aies un business physique ou en ligne, elle t'aide à performer.</p>
+        </header>
+
+        <div class="sig-videos">
+          <article class="sig-card reveal">
+            <div class="sig-card__media" id="ali-video">
+              <!-- Rempli par main.js : vidéo YouTube d'Ali (ALI_VIDEO_URL), ou emplacement provisoire -->
+            </div>
+            <div class="sig-card__body sig-card__body--proof">
+              <p data-k="signature-3" class="sig-card__figure" aria-hidden="true">×3</p>
+              <p data-k="signature-4" class="sig-card__text">Lors de sa journée signature, Ali a fait 3&nbsp;fois son chiffre d'affaires habituel d'une journée, en 45&nbsp;minutes.</p>
+            </div>
+          </article>
+          <article class="sig-card reveal">
+            <div class="sig-card__media" id="signature-video">
+              <!-- Rempli par main.js : vidéo YouTube d'une journée signature (SIGNATURE_VIDEO_URL), ou emplacement provisoire -->
+            </div>
+            <div class="sig-card__body">
+              <p data-k="signature-5" class="sig-card__text">Une journée signature, en images.</p>
+            </div>
+          </article>
+        </div>
+
+        <ul class="sig-benefits">
+          <li class="sig-benefit reveal">
+            <h3 data-k="signature-6" class="sig-benefit__title">Plus de chiffre</h3>
+            <p data-k="signature-7">Une stratégie commerciale qui maximise la conversion.</p>
+          </li>
+          <li class="sig-benefit reveal">
+            <h3 data-k="signature-8" class="sig-benefit__title">Une meilleure fidélisation</h3>
+            <p data-k="signature-9">Tes clients vivent un moment à part avec ta marque, et ils s'en souviennent.</p>
+          </li>
+          <li class="sig-benefit reveal">
+            <h3 data-k="signature-10" class="sig-benefit__title">Une dynamique d'équipe</h3>
+            <p data-k="signature-11">Ton équipe travaille vers un même objectif, avec une date précise.</p>
+          </li>
+          <li class="sig-benefit reveal">
+            <h3 data-k="signature-12" class="sig-benefit__title">L'effet lancement</h3>
+            <p data-k="signature-13">Une date, un rendez-vous, une annonce&nbsp;: l'attention monte avant, les ventes suivent le jour J.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Chiffres clés -->
+    <section class="section chiffres" id="chiffres" aria-labelledby="chiffres-title">
+      <div class="wrap chiffres__grid">
+        <picture class="chiffres__photo reveal">
+          <source srcset="Assets/Images/web/dylan-urbain.webp" type="image/webp">
+          <img src="Assets/Images/web/dylan-urbain.jpg" alt="Dylan, bras croisés, devant un mur graffé" width="900" height="1350" loading="lazy">
+        </picture>
+        <div class="chiffres__text">
+          <h2 data-k="chiffres-1" class="h2 reveal" id="chiffres-title">Des bases, toujours les mêmes.</h2>
+          <p data-k="chiffres-2" class="reveal">En 2021, Dylan a travaillé aux côtés d'un entrepreneur qui fait plusieurs millions. En un mois, il a fait ses premiers 10&nbsp;000&nbsp;€ net. Ce n'était pas de la magie&nbsp;: il a vu de l'intérieur que tout reposait sur des bases, toujours les mêmes. Aujourd'hui, avec Laura, ils les mettent au service de ton business.</p>
+          <dl class="stats">
+            <div class="stat reveal">
+              <dt class="sr-only">Business lancés</dt>
+              <dd><span class="stat__num" data-count="4">4</span><span data-k="chiffres-3" class="stat__label">business lancés, en physique et en ligne</span></dd>
+            </div>
+            <div class="stat reveal">
+              <dt class="sr-only">Entreprises aidées</dt>
+              <dd><span class="stat__num" data-count="54">54</span><span data-k="chiffres-4" class="stat__label">entreprises aidées, en physique et en ligne</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Formation gratuite -->
+    <section class="section masterclass-section" id="masterclass" aria-labelledby="masterclass-title">
+      <div class="wrap">
+        <div class="masterclass__text">
+          <p data-k="masterclass-tag" class="mq__tag reveal">Gratuit · sur YouTube · 7 semaines</p>
+          <h2 data-k="pour-qui-11" class="mq__title reveal" id="masterclass-title">La Masterclass Business</h2>
+          <p data-k="pour-qui-12" class="masterclass__promise reveal">Vendre plus, et plus cher.</p>
+          <p data-k="pour-qui-13" class="reveal">Les 5 bases du marketing, appliquées sur ton business. Sept semaines sur YouTube, un module par semaine. Gratuit, sans formulaire, sans page de vente. À chaque étape, tu appliques et tu nous envoies ton travail en message sur Instagram&nbsp;; chaque semaine, des cas sont corrigés en live.</p>
+          <div class="reveal"><a data-k="pour-qui-14" class="btn btn--blue-soft btn--cta btn--lg" id="masterclass-link" href="https://www.instagram.com/dyetlau/" target="_blank" rel="noopener">Regarder la Masterclass</a></div>
+        </div>
+      </div>
+      <div class="mq" aria-label="Photos de Dylan et Laura">
+        <ul class="mq__track" id="mq-track">
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/dylan-urbain.webp" type="image/webp"><img src="Assets/Images/web/dylan-urbain.jpg" alt="Dylan en ville" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/duo-rue.webp" type="image/webp"><img src="Assets/Images/web/duo-rue.jpg" alt="Dylan et Laura dans la rue" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/laura.webp" type="image/webp"><img src="Assets/Images/web/laura.jpg" alt="Laura" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/hero-2c17-poster-mobile.webp" type="image/webp"><img src="Assets/Images/web/hero-2c17-poster-mobile.jpg" alt="Dy&amp;Lau en tournage" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/dylan-costume.webp" type="image/webp"><img src="Assets/Images/web/dylan-costume.jpg" alt="Dylan en costume" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/duo-cafe.webp" type="image/webp"><img src="Assets/Images/web/duo-cafe.jpg" alt="Dylan et Laura au café" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/hero-poster-mobile.webp" type="image/webp"><img src="Assets/Images/web/hero-poster-mobile.jpg" alt="Dy&amp;Lau au travail" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/dylan.webp" type="image/webp"><img src="Assets/Images/web/dylan.jpg" alt="Dylan" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/dylan-laura-urbain.webp" type="image/webp"><img src="Assets/Images/web/dylan-laura-urbain.jpg" alt="Dylan et Laura" loading="lazy" decoding="async"></picture></li>
+            <li class="mq__item"><picture><source srcset="Assets/Images/web/hero-1030-poster-mobile.webp" type="image/webp"><img src="Assets/Images/web/hero-1030-poster-mobile.jpg" alt="Dy&amp;Lau en coulisses" loading="lazy" decoding="async"></picture></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pour qui -->
+    <section class="section pourqui" id="pour-qui" aria-labelledby="pourqui-title">
+      <div class="wrap">
+        <h2 data-k="pour-qui-1" class="h2 reveal" id="pourqui-title">Pour qui, et pour qui pas</h2>
+        <div class="pourqui__grid">
+          <div class="fit fit--yes reveal">
+            <h3 data-k="pour-qui-2" class="fit__title">C'est pour toi si</h3>
+            <ul class="ticks">
+              <li data-k="pour-qui-3">tu as déjà un business qui tourne&nbsp;;</li>
+              <li data-k="pour-qui-4">tu veux vendre plus&nbsp;;</li>
+              <li data-k="pour-qui-5">tu en as assez de tout porter seul&nbsp;;</li>
+              <li data-k="pour-qui-6">tu es prêt à t'impliquer.</li>
+            </ul>
+          </div>
+          <div class="fit fit--no reveal">
+            <h3 data-k="pour-qui-7" class="fit__title">Ce n'est pas pour toi si</h3>
+            <p data-k="pour-qui-8">tu n'as pas encore lancé ton activité. Commence par la Masterclass Business, gratuite, juste en dessous.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Candidature -->
+    <section class="section candidature" id="candidature" aria-labelledby="cand-title">
+      <div class="wrap">
+        <header class="section-head cand__head">
+          <p data-k="candidature-e1" class="eyebrow reveal">Diagnostic</p>
+          <h2 data-k="candidature-e2" class="h2 reveal" id="cand-title">Ton diagnostic gratuit</h2>
+          <p data-k="candidature-e3" class="section-head__lead reveal">Cinq questions, deux minutes. On regarde ton business et on te dit si on peut t'aider.</p>
+        </header>
+
+        <form class="apply reveal" id="apply" novalidate>
+          <div class="apply__progress">
+            <p class="apply__count" id="apply-count">Question 1 sur 5</p>
+            <div class="bar" role="progressbar" aria-labelledby="apply-count" aria-valuemin="1" aria-valuemax="5" aria-valuenow="1"><span id="apply-bar"></span></div>
+          </div>
+
+          <fieldset class="step is-active" data-step="1">
+            <legend data-k="candidature-3" class="step__q">Quel est ton secteur d'activité&nbsp;?</legend>
+            <label class="sr-only" for="f-secteur">Ton secteur d'activité</label>
+            <input class="field" id="f-secteur" name="secteur" type="text" autocomplete="organization-title" placeholder="Ex. restauration, coiffure, formation en ligne" required>
+          </fieldset>
+
+          <fieldset class="step" data-step="2">
+            <legend data-k="candidature-4" class="step__q">Ton chiffre d'affaires mensuel, à peu près&nbsp;?</legend>
+            <div class="options">
+              <label class="opt"><input type="radio" name="ca" value="Moins de 5 000 €" required><span data-k="candidature-5">Moins de 5&nbsp;000&nbsp;€</span></label>
+              <label class="opt"><input type="radio" name="ca" value="5 000 à 15 000 €"><span data-k="candidature-6">5&nbsp;000 à 15&nbsp;000&nbsp;€</span></label>
+              <label class="opt"><input type="radio" name="ca" value="15 000 à 50 000 €"><span data-k="candidature-7">15&nbsp;000 à 50&nbsp;000&nbsp;€</span></label>
+              <label class="opt"><input type="radio" name="ca" value="Plus de 50 000 €"><span data-k="candidature-8">Plus de 50&nbsp;000&nbsp;€</span></label>
+            </div>
+          </fieldset>
+
+          <fieldset class="step" data-step="3">
+            <legend data-k="candidature-9" class="step__q">Qu'est-ce qui te bloque le plus aujourd'hui&nbsp;?</legend>
+            <div class="options">
+              <label class="opt"><input type="radio" name="blocage" value="Je ne vends pas assez" required><span data-k="candidature-10">Je ne vends pas assez</span></label>
+              <label class="opt"><input type="radio" name="blocage" value="Je suis débordé, tout repose sur moi"><span data-k="candidature-11">Je suis débordé, tout repose sur moi</span></label>
+              <label class="opt"><input type="radio" name="blocage" value="Mon équipe ou mes chiffres"><span data-k="candidature-12">Mon équipe ou mes chiffres</span></label>
+              <label class="opt"><input type="radio" name="blocage" value="Un peu tout ça"><span data-k="candidature-13">Un peu tout ça</span></label>
+            </div>
+            <label data-k="candidature-14" class="field-label" for="f-detail">Tu veux préciser&nbsp;? (facultatif)</label>
+            <textarea class="field" id="f-detail" name="detail" rows="3"></textarea>
+          </fieldset>
+
+          <fieldset class="step" data-step="4">
+            <legend data-k="candidature-15" class="step__q">Comment tu t'appelles&nbsp;?</legend>
+            <label class="sr-only" for="f-prenom">Ton prénom</label>
+            <input class="field" id="f-prenom" name="prenom" type="text" autocomplete="given-name" placeholder="Ton prénom" required>
+          </fieldset>
+
+          <fieldset class="step" data-step="5">
+            <legend data-k="candidature-16" class="step__q">À quel numéro on te joint&nbsp;?</legend>
+            <label class="sr-only" for="f-tel">Ton téléphone</label>
+            <input class="field" id="f-tel" name="telephone" type="tel" autocomplete="tel" inputmode="tel" placeholder="06 12 34 56 78" required aria-describedby="tel-hint">
+            <p data-k="candidature-17" class="hint" id="tel-hint">Avec l'indicatif si tu n'es pas en France (+32, +41, +1…).</p>
+            <p class="consent"><span data-k="candidature-18">Tes réponses servent uniquement à préparer ton appel.</span> <button type="button" class="linklike" data-open="privacy">Politique de confidentialité</button></p>
+          </fieldset>
+
+          <p class="apply__error" id="apply-error" role="alert"></p>
+
+          <div class="apply__nav">
+            <button data-k="candidature-19" class="btn btn--gold btn--cta btn--lg btn--back" type="button" id="apply-prev" hidden>Retour</button>
+            <button data-k="candidature-20" class="btn btn--gold btn--cta btn--lg" type="button" id="apply-next">Continuer</button>
+            <button data-k="candidature-21" class="btn btn--gold btn--cta btn--lg" type="submit" id="apply-send" hidden>Envoyer ma demande</button>
+          </div>
+
+          <div class="apply__done" id="apply-done" hidden tabindex="-1">
+            <p class="apply__done-big" id="apply-done-title">Merci&nbsp;!</p>
+            <p id="apply-done-text">On a bien reçu ta demande. On revient vers toi très vite pour caler ton diagnostic.</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq" id="questions" aria-labelledby="faq-title">
+      <div class="wrap faq__grid">
+        <div class="faq__head">
+          <h2 data-k="questions-1" class="h2 reveal" id="faq-title">Tes questions</h2>
+          <p data-k="questions-2" class="reveal">Une autre question&nbsp;? Pose-la pendant ton diagnostic, ou écris-nous sur <a href="https://www.instagram.com/dyetlau/" target="_blank" rel="noopener">Instagram</a>.</p>
+        </div>
+        <div class="faq__list">
+          <details class="qa reveal">
+            <summary data-k="questions-3">Combien ça coûte&nbsp;?</summary>
+            <p data-k="questions-4">Ça dépend de ton besoin. On te donne le prix exact pendant l'appel.</p>
+          </details>
+          <details class="qa reveal">
+            <summary data-k="questions-5">Je m'engage pour combien de temps&nbsp;?</summary>
+            <p data-k="questions-6">3 mois minimum. C'est le temps qu'il faut pour faire le diagnostic, poser le plan et réparer ce qui te fait perdre des ventes et du temps. Ensuite, on continue au mois si tu veux faire grandir ce qui marche.</p>
+          </details>
+          <details class="qa reveal">
+            <summary data-k="questions-7">Et si mon métier est particulier&nbsp;?</summary>
+            <p data-k="questions-8">On a aidé 54 entreprises, en physique et en ligne, dans des secteurs différents. L'appel sert justement à voir si on peut t'aider. Si ce n'est pas le cas, on te le dit.</p>
+          </details>
+          <details class="qa reveal">
+            <summary data-k="questions-9">C'est quoi, la journée signature&nbsp;?</summary>
+            <p data-k="questions-10">Un temps fort qu'on organise avec toi, une fois tes bases en place. Elle fait du chiffre, fidélise tes clients, mobilise ton équipe et profite de la force d'un lancement. Ali, par exemple, a fait 3 fois son chiffre d'affaires habituel d'une journée, en 45 minutes.</p>
+          </details>
+          <details class="qa reveal">
+            <summary data-k="questions-11">La journée signature, ça marche si je vends en ligne&nbsp;?</summary>
+            <p data-k="questions-12">Oui. Elle prend la forme d'un live de lancement ou d'un événement en visio, avec une offre ouverte seulement ce jour-là.</p>
+          </details>
+          <details class="qa reveal">
+            <summary data-k="questions-13">Pourquoi seulement cinq entreprises à la fois&nbsp;?</summary>
+            <p data-k="questions-14">Parce qu'on travaille vraiment dans ton business. Au-delà, on ne pourrait pas le faire correctement.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Pied de page -->
+  <footer class="footer" id="contact">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__intro">
+          <a class="footer__logo" href="#top" aria-label="Dy&amp;Lau, retour en haut de page">
+            <picture>
+              <source srcset="Assets/Images/web/logo-sm.webp" type="image/webp">
+              <img src="Assets/Images/web/logo-sm.png" alt="Di Hellaw Consulting" width="1349" height="272" loading="lazy">
+            </picture>
+          </a>
+          <p data-k="footer-1" class="footer__text">Dy&amp;Lau t'accompagne pour vendre plus et structurer ton business, sans tout porter seul.</p>
+          <a class="btn btn--gold btn--cta btn--lg footer__cta" href="#candidature"><span data-k="footer-2">Diagnostic gratuit</span></a>
+        </div>
+        <nav class="footer__col" aria-label="Sections de la page">
+          <ul>
+            <li><a data-k="footer-3" href="#candidature">Diagnostic gratuit</a></li>
+            <li><a data-k="footer-4" href="#top">Accueil</a></li>
+            <li><a data-k="footer-5" href="#transformations">Transformations</a></li>
+            <li><a data-k="footer-6" href="#methode">Méthode</a></li>
+            <li><a data-k="footer-7" href="#journee-signature">Journée signature</a></li>
+            <li><a data-k="footer-8" href="#masterclass">La formation gratuite</a></li>
+            <li><a data-k="footer-9" href="#questions">FAQ</a></li>
+          </ul>
+        </nav>
+        <div class="footer__col">
+          <ul>
+            <li><button data-k="footer-10" type="button" class="linklike" data-open="legal">Mentions légales</button></li>
+            <li><button data-k="footer-11" type="button" class="linklike" data-open="privacy">Politique de confidentialité</button></li>
+            <li><a data-k="footer-12" href="https://www.instagram.com/dyetlau/" target="_blank" rel="noopener">Instagram · @dyetlau</a></li>
+            <li id="footer-email" hidden></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <!-- Bande du copyright, sur toute la largeur -->
+    <div class="footer__bottom">
+      <div class="wrap">
+        <p>© <span id="year">2026</span> Dy&amp;Lau. Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mentions légales -->
+  <dialog class="modal" id="legal" aria-labelledby="legal-title">
+    <div class="modal__inner">
+      <h2 data-k="legal-1" id="legal-title">Mentions légales</h2>
+      <dl class="modal__dl">
+        <dt data-k="legal-2">Raison sociale</dt><dd data-k="legal-3">En cours de mise à jour</dd>
+        <dt data-k="legal-4">Forme juridique</dt><dd data-k="legal-5">En cours de mise à jour</dd>
+        <dt data-k="legal-6">SIRET</dt><dd data-k="legal-7">En cours de mise à jour</dd>
+        <dt data-k="legal-8">Adresse</dt><dd data-k="legal-9">En cours de mise à jour</dd>
+        <dt data-k="legal-10">Responsable de la publication</dt><dd data-k="legal-11">En cours de mise à jour</dd>
+        <dt data-k="legal-12">Hébergeur du site</dt><dd data-k="legal-13">Netlify, Inc., États-Unis (netlify.com)</dd>
+      </dl>
+      <button class="btn btn--gold btn--cta btn--lg" type="button" data-close>Fermer</button>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="privacy" aria-labelledby="privacy-title">
+    <div class="modal__inner">
+      <h2 data-k="privacy-1" id="privacy-title">Politique de confidentialité</h2>
+      <p data-k="privacy-2">Les informations que tu nous transmets via le formulaire de diagnostic (secteur, chiffre d'affaires approximatif, ce qui te bloque, prénom, téléphone) servent uniquement à préparer et organiser ton appel avec Dy&amp;Lau. Elles ne sont ni vendues ni cédées.</p>
+      <p data-k="privacy-3">Tu peux demander à tout moment l'accès, la correction ou la suppression de tes données en nous écrivant sur Instagram (@dyetlau).</p>
+      <p data-k="privacy-4">La durée de conservation et les coordonnées du responsable du traitement sont en cours de mise à jour.</p>
+      <button class="btn btn--gold btn--cta btn--lg" type="button" data-close>Fermer</button>
+    </div>
+  </dialog>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="main.js" defer></script>
+  <script src="editor.js" defer></script>
+</body>
+</html>

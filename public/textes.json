@@ -1,0 +1,103 @@
+{
+  "_lisezmoi": "Textes du site Dy&Lau. Modifiables depuis le mode édition de l'aperçu, ou à la main ici. 'textes' remplace le texte des éléments marqués data-k dans index.html.",
+  "textes": {
+    "equipe-6": "Ton positionnement unique, celui qu'on ne confond avec personne<br>",
+    "chiffres-2": "En 2021, Dylan a travaillé aux côtés d'un entrepreneur qui fait plusieurs millions. En un mois, il a fait ses premiers 10&nbsp;000&nbsp;€ net. Ce n'était pas de la magie&nbsp;: il a vu et appris de l'intérieur les bases qui faisaient tourner ce business. Aujourd'hui, avec Laura, ils les mettent au service de ton business. Il t’a préparé une Masterclass gratuite pour maîtriser enfin les bases qui font toute la différence.",
+    "pour-qui-1": "Est-ce fait pour toi ?",
+    "questions-6": "3 mois minimum. C'est le temps qu'il faut pour faire le diagnostic, poser le plan et réparer ce qui te fait perdre des ventes et du temps.",
+    "questions-10": "Un temps fort qu'on organise avec toi, une fois tes bases en place. Elle fait du chiffre, fidélise tes clients, mobilise ton équipe et profite de la force d'un lancement.",
+    "questions-12": "Oui. On s'adapte à votre business.",
+    "transformations-2": "Des entrepreneurs, en boutique ou en ligne. Leur business avant, leur business après, avec leurs mots.",
+    "equipe-1": "Deux bras droit. Un seul business&nbsp;: le tien.",
+    "equipe-12": "<strong>Tes chiffres en ordre&nbsp;:</strong> pré-comptabilité, factures électronique,&nbsp; lien avec ton expert-comptable.",
+    "chiffres-1": "Des bases qui ont générés des millions !",
+    "chiffres-3": "Business lancés, en physique et en ligne",
+    "chiffres-4": "Entreprises aidées, en physique et en ligne",
+    "pour-qui-2": "C'est pour toi si :&nbsp;",
+    "pour-qui-7": "Ce n'est pas pour toi si :&nbsp;",
+    "pour-qui-8": "tu n'as pas encore lancé ton activité. Commence par la Masterclass Business, gratuite, juste en dessous.",
+    "methode-e2": "Trois étapes qui changent ton business",
+    "transformations-e1": "Transformations clients",
+    "candidature-e2": "En seulement 1 min&nbsp; &nbsp;",
+    "copie-top-1": "Tes bras droit <em>marketing &amp; organisationnel</em> en francophonie.",
+    "copie-top-6": "Pour l'instant · gratuit · sur YouTube",
+    "masterclass-tag": "Gratuit · sur YouTube&nbsp;"
+  },
+  "cartes": [
+    {
+      "impact": "3 fois son chiffre d'affaires habituel d'une journée, en 45 minutes.",
+      "nom": "Ali",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    },
+    {
+      "impact": "",
+      "nom": "",
+      "secteur": "",
+      "youtube": ""
+    }
+  ],
+  "reglages": {
+    "videoFond": "",
+    "videoAli": "",
+    "videoAliSeconde": 0,
+    "videoJourneeSignature": "",
+    "lienMasterclass": "",
+    "adresseFormulaire": "",
+    "emailContact": ""
+  }
+}
